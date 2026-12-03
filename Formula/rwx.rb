@@ -1,20 +1,20 @@
 class Rwx < Formula
   desc "RWX is the CI platform with the best developer experience, powering the fastest builds"
   homepage "https://www.rwx.com"
-  version "3.39.1"
+  version "3.39.2"
 
   if OS.mac?
     if Hardware::CPU.intel?
       url "https://github.com/rwx-cloud/rwx/releases/download/v#{version}/rwx-darwin-x86_64", user_agent: :fake
-      sha256 "060b8b517d4577b1dc0a0f61f18132cc8d6e337b91b19567ba58d9a4a02fc1df"
+      sha256 "8ef9b31d13fc67ef10c053ba60b64b36879ed9a5bcedb497430fab18753480b0"
     elsif Hardware::CPU.arm?
       url "https://github.com/rwx-cloud/rwx/releases/download/v#{version}/rwx-darwin-aarch64", user_agent: :fake
-      sha256 "f6653d6c1c31fef69127a0c92955519e42cc2dd9fc19b2235ced3b6b15e17331"
+      sha256 "fe0248c7a0d0cd75cb05f0b2dc0a0abc333b2f08dd2914e8dba9ced0fc7b4ee0"
     end
   else
     if Hardware::CPU.intel?
       url "https://github.com/rwx-cloud/rwx/releases/download/v#{version}/rwx-linux-x86_64", user_agent: :fake
-      sha256 "5ad2510f909d767e9f098ec53380f3c8d1ecb656e774adc6dc20ea7a63716cee"
+      sha256 "279f3896cb26f71653b0081b8cdc0e020097410c7284f8a5a7c0a0d14cc3860b"
     end
   end
 
